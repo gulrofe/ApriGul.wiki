@@ -1,1 +1,1 @@
-https://github.com/gulrofe/ApriGul/blob/main/baratus.jpg
+![](https://github.com/gulrofe/ApriGul/blob/main/baratus.jpg)
